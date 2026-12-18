@@ -6,6 +6,16 @@
 
 ![BriefKey Preview](docs/preview.png)
 
+## What It Can Do (Screenshots)
+
+| 1. Snippet Builder | 2. Saved Templates & Stats |
+| :---: | :---: |
+| ![1. Snippet Builder](docs/01-overview.png)<br>_Create trigger shortcuts with date, time, URL, cursor, and fill-in tokens._ | ![2. Saved Templates & Stats](docs/02-action.png)<br>_Live saved-character counter and searchable snippet library._ |
+
+| 3. Live Quick-Test Box | 4. Live Textarea Expansion |
+| :---: | :---: |
+| ![3. Live Quick-Test Box](docs/03-controls.png)<br>_Preview expansions immediately before typing on real websites._ | ![4. Live Textarea Expansion](docs/04-result.png)<br>_Triggers expand cleanly in standard forms and contenteditable boxes._ |
+
 ## Overview
 Expand short triggers like ;sig or ;thanks into dynamic templates anywhere on the web. Built using `Toolbar Action Popup, Content Script Page Integration, Background Service Worker` with `chrome.storage.local` persistence and zero external dependencies.
 
@@ -57,6 +67,10 @@ content/
   expander.js
 docs/
   preview.png
+  01-overview.png
+  02-action.png
+  03-controls.png
+  04-result.png
 icons/
   icon128.png
   icon16.png
